@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>焰团 YANTO · 情绪火花 第一弹 | MOOD SPARKS</title>
-<meta name="description" content="焰团 YANTO 原创潮玩 IP 图鉴：情绪火花系列，8 款常规 + 1 款隐藏。同一只小火团，九种心情。">
-<link rel="icon" href="images/01-angry.jpg">
+<title>Angry Molly 心火怒放 · 毛绒挂件图鉴 | ANGRY ENERGY</title>
+<meta name="description" content="POP MART Angry Molly 心火怒放系列毛绒挂件：6 款常规 + 1 款隐藏。六种颜色，六种生气的样子。">
+<link rel="icon" href="images/molly/01-red.jpg">
 <meta property="og:type" content="website">
-<meta property="og:title" content="焰团 YANTO · 情绪火花 MOOD SPARKS">
-<meta property="og:description" content="同一只小火团，九种心情。8 款常规 + 1 款隐藏。">
-<meta property="og:image" content="images/00-lineup.jpg">
+<meta property="og:title" content="Angry Molly · 心火怒放 毛绒挂件图鉴">
+<meta property="og:description" content="六种颜色，六种生气的样子。6 款常规 + 1 款隐藏。">
+<meta property="og:image" content="images/molly/hero.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,11 +19,11 @@
 <header class="topbar" id="topbar">
   <a class="brand" href="#cover">
     <span class="brand-flame" aria-hidden="true"></span>
-    <span class="brand-text">焰团 <em>YANTO</em></span>
+    <span class="brand-text">Molly <em>ANGRY ENERGY</em></span>
   </a>
   <div class="topbar-right">
-    <span class="series-pill">情绪火花 01</span>
-    <span class="count" id="count">图鉴 0 / 9</span>
+    <span class="series-pill">心火怒放 01</span>
+    <span class="count" id="count">图鉴 0 / 7</span>
   </div>
 </header>
 
@@ -31,23 +31,23 @@
   <!-- ============ COVER ============ -->
   <section class="cover" id="cover">
     <div class="cover-inner">
-      <p class="kicker">ORIGINAL CHARACTER · BLIND BOX SERIES</p>
+      <p class="kicker">POP MART · ANGRY MOLLY · PLUSH PENDANT</p>
       <h1 class="cover-title">
-        <span class="cn">情绪火花</span>
-        <span class="en">MOOD&nbsp;SPARKS</span>
+        <span class="cn">心火怒放</span>
+        <span class="en">ANGRY&nbsp;ENERGY</span>
       </h1>
       <p class="cover-sub">
-        同一只小火团，九种心情。<br>
-        头顶点着的那簇火苗，会随心情换颜色。
+        六种颜色，六种生气的样子。<br>
+        头顶那簇火，是它不肯熄灭的小脾气。
       </p>
 
-      <figure class="lineup">
-        <img src="images/00-lineup.jpg" alt="焰团 YANTO 情绪火花系列九款合影" width="1800" height="1010" fetchpriority="high">
-        <figcaption>第一弹全 9 款 · 8 常规 + 1 隐藏</figcaption>
+      <figure class="lineup lineup--tall">
+        <img src="images/molly/hero.jpg" alt="Angry Molly 心火怒放系列毛绒挂件实拍" width="1600" height="1847" fetchpriority="high">
+        <figcaption>6 款常规 + 1 款隐藏 · 毛绒挂件</figcaption>
       </figure>
 
       <div class="meta-chips">
-        <span>全高约 7 cm</span><span>搪胶 + 植绒</span><span>隐藏概率 1 / 24</span>
+        <span>全高约 13 cm</span><span>搪胶毛绒</span><span>隐藏款 1 款</span>
       </div>
 
       <div class="cover-actions">
@@ -62,8 +62,8 @@
   <section class="section" id="gallery">
     <header class="section-head">
       <p class="kicker">THE COLLECTION</p>
-      <h2>九只小火团</h2>
-      <p class="section-sub">点开任意一只，看看它今天是什么心情。</p>
+      <h2>六只生气的小家伙</h2>
+      <p class="section-sub">同一张脸，六种颜色。点开任意一只，看看它今天的气从哪来。</p>
     </header>
     <div class="grid" id="grid"></div>
   </section>
@@ -116,25 +116,25 @@
   <!-- ============ QUIZ ============ -->
   <section class="section" id="quiz">
     <header class="section-head">
-      <p class="kicker">YOUR EMBER</p>
-      <h2>你是哪一团火</h2>
+      <p class="kicker">YOUR ANGER</p>
+      <h2>你今天是哪种火</h2>
       <p class="section-sub">两个问题，找出和你最像的那一只。</p>
     </header>
 
     <form class="quiz" id="quizForm">
       <fieldset class="q">
-        <legend><b>Q1</b> 今天的心情更像</legend>
-        <label><input type="radio" name="q1" value="anger" required><span>有点想发火</span></label>
-        <label><input type="radio" name="q1" value="calm"><span>安静待机</span></label>
-        <label><input type="radio" name="q1" value="soft"><span>软软的、暖暖的</span></label>
-        <label><input type="radio" name="q1" value="wet"><span>有点想哭</span></label>
+        <legend><b>Q1</b> 今天想发火的原因是</legend>
+        <label><input type="radio" name="q1" value="anger" required><span>被人踩了一脚</span></label>
+        <label><input type="radio" name="q1" value="calm"><span>困，但不想说</span></label>
+        <label><input type="radio" name="q1" value="soft"><span>其实没有，只想被哄</span></label>
+        <label><input type="radio" name="q1" value="wet"><span>委屈，说不出口</span></label>
       </fieldset>
       <fieldset class="q">
-        <legend><b>Q2</b> 你更靠近</legend>
-        <label><input type="radio" name="q2" value="night" required><span>夜空和星星</span></label>
-        <label><input type="radio" name="q2" value="glow"><span>一盏小灯</span></label>
-        <label><input type="radio" name="q2" value="loud"><span>爆炸的快乐</span></label>
-        <label><input type="radio" name="q2" value="dream"><span>雾一样的梦</span></label>
+        <legend><b>Q2</b> 你的火是什么颜色</legend>
+        <label><input type="radio" name="q2" value="night" required><span>碧蓝，像冷掉的脾气</span></label>
+        <label><input type="radio" name="q2" value="glow"><span>粉红，气也是可爱的</span></label>
+        <label><input type="radio" name="q2" value="loud"><span>大红，一点就着</span></label>
+        <label><input type="radio" name="q2" value="dream"><span>紫的，闷在心里烧</span></label>
       </fieldset>
       <button class="btn btn-primary" type="submit">找出我的那只</button>
     </form>
@@ -146,20 +146,21 @@
   <section class="section section-about" id="about">
     <div class="about-card">
       <p class="kicker">ABOUT THE SERIES</p>
-      <h2>关于「焰团」</h2>
+      <h2>关于「心火怒放」</h2>
       <p>
-        焰团是一群住在火柴盒里的小火团。它们不会说话，只会用头顶那簇火苗表达情绪：
-        火苗竖起来是生气，垂下去是困了，炸开是开心到过载。
+        Angry Molly 是 POP MART 旗下 Molly 的“生气版本”：同样是那张圆脸和大眼睛，
+        但眉头压低、嘴角向下，把不高兴写在脸上。心火怒放系列把这种小脾气做成六种颜色，
+        头顶那簇火苗一样的小帽子，就是它的情绪本身。
       </p>
       <p>
-        情绪火花是这个 IP 的第一弹，九只小火团来自同一副身体，靠配色、配饰和火苗形状区分。
-        它们不是九个角色，是同一只小火团的九种心情。
+        这一页把它做成了可交互的线上图鉴：六只常规款加一只隐藏款，长按盲盒可以摇一摇拆开，
+        还能做一个两题的小测试，看看你今天是哪一种火。
       </p>
       <dl class="about-list">
-        <div><dt>系列</dt><dd>情绪火花 · 第一弹</dd></div>
-        <div><dt>款数</dt><dd>8 常规 + 1 隐藏（1/24）</dd></div>
-        <div><dt>材质</dt><dd>搪胶 + 植绒 + 金属挂环</dd></div>
-        <div><dt>说明</dt><dd>原创 IP 概念设计与 AI 视觉稿，非官方商品</dd></div>
+        <div><dt>系列</dt><dd>Angry Molly · 心火怒放</dd></div>
+        <div><dt>款数</dt><dd>6 常规 + 1 隐藏</dd></div>
+        <div><dt>材质</dt><dd>毛绒 + 搪胶 + 金属挂环</dd></div>
+        <div><dt>说明</dt><dd>课程作业 · 非官方页面 · 形象版权归泡泡玛特所有</dd></div>
       </dl>
     </div>
   </section>
@@ -167,8 +168,8 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <p class="footer-brand">焰团 YANTO <span>·</span> MOOD SPARKS</p>
-    <p class="footer-note">原创 IP 概念作品 · 形象与画面由 AI 生成 · 与任何品牌无关</p>
+    <p class="footer-brand">ANGRY MOLLY <span>·</span> 心火怒放</p>
+    <p class="footer-note">课程作业 / 粉丝向交互演示 · 非官方 · 画面与商品图由实拍与 AI 辅助生成</p>
   </div>
 </footer>
 

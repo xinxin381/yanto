@@ -1,82 +1,64 @@
-/* 焰团 YANTO · 情绪火花 — H5 logic */
+/* Angry Molly · 心火怒放 — H5 logic */
 (() => {
   'use strict';
 
   const DATA = [
     {
-      id: 'angry', no: '01', cn: '怒焰', en: 'ANGRY FLAME', secret: false,
-      img: 'images/01-angry.jpg',
-      mood: '火苗竖得笔直，谁都能看出它在生气。',
-      quote: '“我今天很生气，但还是很可爱。”',
-      desc: '最容易点燃的一只。生气时火苗会分叉成尖角，胸口那枚小火焰徽章也会跟着发烫；只要有人递上一颗糖，火苗就会慢慢软下来。'
+      id: 'red', no: '01', cn: '爱火', en: 'LOVE FLAME', secret: false,
+      img: 'images/molly/01-red.jpg',
+      mood: '把生气穿在身上，红色最显眼。',
+      quote: '“我不是生气了，我是在燃烧。”',
+      desc: '最经典的一只。红裙子、绿绒帽、金色卷发，一整套都是它最骄傲的样子。整盒里第一眼被认出的通常就是它。'
     },
     {
-      id: 'calm', no: '02', cn: '静焰', en: 'CALM FLAME', secret: false,
-      img: 'images/02-calm.jpg',
-      mood: '把火收进围巾里，安静待机。',
-      quote: '“不说话的时候，我在充电。”',
-      desc: '围巾是它的开关，系上就进入省电模式。火苗垂下来，呼吸变慢，适合放在电脑旁边陪你打字。'
+      id: 'green', no: '02', cn: '翠火', en: 'MOSS FLAME', secret: false,
+      img: 'images/molly/02-green.jpg',
+      mood: '闷闷的，像夏天草地里的一点火。',
+      quote: '“我不吵，我只是在心里冒烟。”',
+      desc: '绿色的一只气得很安静。它不喜欢把不高兴说出来，只会把帽檐压低一点，让你自己发现。'
     },
     {
-      id: 'warm', no: '03', cn: '暖焰', en: 'WARM FLAME', secret: false,
-      img: 'images/03-warm.jpg',
-      mood: '抱着一颗星星，负责温暖别人。',
-      quote: '“星星很轻，但抱久了也会累。”',
-      desc: '系列里最好脾气的一只。怀里那颗小星星是它捡来的，谁要是冷，它就把星星借给谁。'
+      id: 'pink', no: '03', cn: '粉火', en: 'BLUSH FLAME', secret: false,
+      img: 'images/molly/03-pink.jpg',
+      mood: '连生气都是可爱的颜色。',
+      quote: '“哄我一下，我就原谅你。”',
+      desc: '粉头发、粉裙子、粉绒帽，气鼓鼓但没什么杀伤力。六只里最容易被先抱走的一只。'
     },
     {
-      id: 'star', no: '04', cn: '星焰', en: 'STAR FLAME', secret: false,
-      img: 'images/04-star.jpg',
-      mood: '身体里住着一小片夜空。',
-      quote: '“别看我现在安静，我体内有星系。”',
-      desc: '深蓝的身体里散着细小的金色星点。深夜出门时，它头上的火苗会变成导航灯。'
+      id: 'cyan', no: '04', cn: '碧火', en: 'COOL FLAME', secret: false,
+      img: 'images/molly/04-cyan.jpg',
+      mood: '冷冷的，气到结冰那种。',
+      quote: '“别跟我说话，我在降温。”',
+      desc: '蓝绿色的一只，生气时反而更安静。挂件环是它最爱甩来甩去的东西，甩得越快说明越不高兴。'
     },
     {
-      id: 'mist', no: '05', cn: '雾焰', en: 'MIST FLAME', secret: false,
-      img: 'images/05-mist.jpg',
-      mood: '半梦半醒，像一层薄纱。',
-      quote: '“你说什么？我刚睡醒。”',
-      desc: '火苗不再燃烧，而是化成轻烟。它总在下午三点犯困，眼睛半睁不睁，说话也慢半拍。'
+      id: 'purple', no: '05', cn: '紫火', en: 'VIOLET FLAME', secret: false,
+      img: 'images/molly/05-purple.jpg',
+      mood: '闷在心里慢慢烧，谁劝都没用。',
+      quote: '“我的火，是紫色的。”',
+      desc: '颜色最深的一只，白发配紫帽，眼神里有一点不服气。适合放在书包上，替你把不开心都挂住。'
     },
     {
-      id: 'tear', no: '06', cn: '泪焰', en: 'TEAR FLAME', secret: false,
-      img: 'images/06-tear.jpg',
-      mood: '委屈的时候，眼睛会漏水。',
-      quote: '“我没有哭，是火苗在滴水。”',
-      desc: '情绪最细的一只。被误会时眼角会挂一颗小水珠，看得人会忍不住先道歉。'
+      id: 'brown', no: '06', cn: '栗火', en: 'CARAMEL FLAME', secret: false,
+      img: 'images/molly/06-brown.jpg',
+      mood: '气完了就想吃点甜的。',
+      quote: '“先给我一块栗子蛋糕。”',
+      desc: '棕帽棕裙、黄头发的一只，是三只小只里最憨的。生气的保质期很短，通常一顿甜点就结束了。'
     },
     {
-      id: 'glow', no: '07', cn: '光焰', en: 'GLOW FLAME', secret: false,
-      img: 'images/07-glow.jpg',
-      mood: '轻轻发亮，是它存在的方式。',
-      quote: '“不用很亮，亮着就好。”',
-      desc: '奶油色的身体配香槟金的火苗，夜里会透出很淡的光。它喜欢待在窗台上，替房间留一盏小灯。'
-    },
-    {
-      id: 'boom', no: '08', cn: '爆焰', en: 'BOOM FLAME', secret: false,
-      img: 'images/08-boom.jpg',
-      mood: '能量过载，火苗炸成烟花。',
-      quote: '“我控制不住我自己的快乐！”',
-      desc: '最吵的一只。开心到极点时，头顶的火会炸成好几个分叉，脸上的星星贴纸也会跟着亮。'
-    },
-    {
-      id: 'gold', no: 'SE', cn: '金焰', en: 'GOLD FLAME · SECRET', secret: true,
-      img: 'images/09-gold.jpg',
-      mood: '把火苗修成王冠的那一只。',
-      quote: '“传说中，它只在很热的城市出现。”',
-      desc: '隐藏款。全身珠光金，火苗修成了小皇冠，眼睛是宝石红。拆到它的人会被要求立刻许一个愿。'
+      id: 'gold', no: 'SE', cn: '金焰', en: 'GOLDEN FLAME · SECRET', secret: true,
+      img: 'images/molly/se-gold.jpg',
+      mood: '传说中全身镀金的那一只。',
+      quote: '“气到发光，也是一种本事。”',
+      desc: '隐藏款。整只换成香槟金的珠光材质，连眼睛都换成了宝石红。整盒里如果有它，就是当天的运气。'
     }
   ];
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const STORE = 'yanto.collection.v1';
+  const STORE = 'molly.collection.v1';
 
-  const state = {
-    found: new Set(),
-    unlocked: new Set(),
-    last: null
-  };
+  const state = { found: new Set(), unlocked: new Set(), last: null };
 
   try {
     const saved = JSON.parse(localStorage.getItem(STORE) || '{}');
@@ -96,9 +78,8 @@
   /* ---------------- gallery ---------------- */
   const grid = $('#grid');
   const countEl = $('#count');
-
   const owned = () => new Set([...state.found, ...state.unlocked]);
-  const syncCount = () => { countEl.textContent = `图鉴 ${owned().size} / 9`; };
+  const syncCount = () => { countEl.textContent = `图鉴 ${owned().size} / ${DATA.length}`; };
 
   const renderGrid = () => {
     grid.innerHTML = DATA.map(d => {
@@ -118,7 +99,6 @@
           </div>
         </button>`;
     }).join('');
-
     syncCount();
   };
 
@@ -131,7 +111,6 @@
       state.unlocked.add(d.id);
       save();
       card.classList.remove('locked');
-      const fig = card.querySelector('.card-figure');
       const badge = card.querySelector('.lock-badge');
       if (badge) badge.remove();
       card.querySelector('h3').textContent = d.cn;
@@ -172,9 +151,7 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
   };
 
-  modal.addEventListener('click', e => {
-    if (e.target.closest('[data-close]')) closeModal();
-  });
+  modal.addEventListener('click', e => { if (e.target.closest('[data-close]')) closeModal(); });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && !modal.hidden) closeModal();
   });
@@ -202,7 +179,6 @@
     state.found.add(d.id);
     save();
     renderGrid();
-    syncCount();
 
     $('#revealTag').textContent = d.secret ? '隐藏款' : '常规款';
     $('#revealTag').classList.toggle('secret', d.secret);
@@ -229,11 +205,8 @@
       if (!start) start = now;
       const p = Math.min(1, (now - start) / DUR);
       bar.style.width = `${p * 100}%`;
-      if (p < 1) {
-        box._raf = requestAnimationFrame(step);
-      } else {
-        finish();
-      }
+      if (p < 1) { box._raf = requestAnimationFrame(step); }
+      else { finish(); }
     };
     const finish = () => {
       cancelAnimationFrame(box._raf);
@@ -283,7 +256,7 @@
     ctx.scale(dpr, dpr);
     const colors = secret
       ? ['#C89A5A', '#EBCB96', '#F6E3B4', '#E2542C']
-      : ['#E2542C', '#F0A24E', '#C89A5A', '#2E3B52'];
+      : ['#E2542C', '#F0A24E', '#57B8B0', '#D65E8E'];
     const parts = Array.from({ length: secret ? 90 : 56 }, () => ({
       x: innerWidth / 2 + (Math.random() - .5) * 120,
       y: innerHeight / 2 + (Math.random() - .5) * 60,
@@ -319,14 +292,14 @@
 
   /* ---------------- quiz ---------------- */
   const MAP = {
-    anger: ['angry', 'boom'],
-    calm: ['calm', 'glow'],
-    soft: ['warm', 'glow'],
-    wet: ['tear', 'mist'],
-    night: ['star', 'mist'],
-    glow: ['glow', 'calm'],
-    loud: ['boom', 'angry'],
-    dream: ['mist', 'star']
+    anger: ['red', 'green'],
+    calm: ['green', 'cyan'],
+    soft: ['pink', 'brown'],
+    wet: ['cyan', 'purple'],
+    night: ['cyan', 'purple'],
+    glow: ['pink', 'red'],
+    loud: ['red', 'pink'],
+    dream: ['purple', 'cyan']
   };
 
   $('#quizForm').addEventListener('submit', e => {
@@ -360,9 +333,7 @@
 
   /* ---------------- chrome ---------------- */
   const topbar = $('#topbar');
-  addEventListener('scroll', () => {
-    topbar.classList.toggle('stuck', scrollY > 12);
-  }, { passive: true });
+  addEventListener('scroll', () => { topbar.classList.toggle('stuck', scrollY > 12); }, { passive: true });
 
   const lineup = $('.lineup');
   if (lineup && matchMedia('(hover:hover)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -375,7 +346,6 @@
     });
     wrap.addEventListener('pointerleave', () => { lineup.style.transform = ''; });
   }
-
 
   syncCount();
   renderGrid();
