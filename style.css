@@ -20,6 +20,7 @@
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
   --ease:cubic-bezier(.22,.61,.36,1);
+  --pad:clamp(16px,4vw,40px);
 }
 
 *{box-sizing:border-box}
@@ -365,4 +366,54 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   html{scroll-behavior:auto}
+}
+
+/* ---------- POP MART family ---------- */
+.section-family{padding-top:clamp(26px,4vw,44px)}
+.family-scroll{
+  display:flex;gap:14px;overflow-x:auto;margin:0 calc(var(--pad) * -1);padding:6px var(--pad) 20px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.family-scroll::-webkit-scrollbar{display:none}
+.family-card{
+  flex:0 0 196px;scroll-snap-align:start;text-align:left;padding:0 0 14px;
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  box-shadow:0 10px 26px -16px rgba(60,36,18,.35);
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+}
+.family-card:hover{transform:translateY(-5px);box-shadow:0 18px 34px -18px rgba(60,36,18,.42)}
+.family-img{display:block;aspect-ratio:1/1;background:#F8F2E9;overflow:hidden}
+.family-img img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.family-body{display:block;padding:12px 14px 0}
+.family-ip{display:block;font-size:9.5px;letter-spacing:.16em;font-weight:800;color:var(--coral)}
+.family-name{display:block;margin-top:3px;font-family:var(--serif);font-size:17px;letter-spacing:.02em;color:var(--ink)}
+.family-since{display:block;margin-top:4px;font-size:10px;letter-spacing:.1em;color:var(--muted)}
+.family-meta{display:grid;grid-template-columns:1fr;gap:30px;margin-top:clamp(26px,4vw,40px)}
+.family-meta-block h3{margin:6px 0 0;font-family:var(--serif);font-weight:600;font-size:clamp(19px,3.2vw,24px);letter-spacing:.01em}
+.tm{list-style:none;margin:16px 0 0;padding:0;border-top:1px dashed var(--line)}
+.tm li{display:flex;gap:16px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.tm span{flex:0 0 46px;font-family:var(--serif);font-size:17px;color:var(--coral);letter-spacing:.02em}
+.tm b{display:block;font-size:12.5px;letter-spacing:.06em}
+.tm em{display:block;font-style:normal;font-size:12px;line-height:1.7;color:var(--ink-2);margin-top:3px}
+.tips{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:13px}
+.tips li{display:flex;gap:11px;font-size:12.5px;line-height:1.8;color:var(--ink-2)}
+.tips b{flex:0 0 22px;font-family:var(--serif);font-size:14px;color:var(--coral)}
+@media (min-width:860px){
+  .family-meta{grid-template-columns:1.15fr 1fr}
+  .family-card{flex-basis:220px}
+}
+
+/* topbar 小屏收窄，避免换行与横向溢出 */
+@media (max-width:430px){
+  .topbar{padding-inline:14px;gap:8px}
+  .brand{font-size:15px}
+  .brand-text em{font-size:9px;letter-spacing:.12em;margin-left:4px}
+  .topbar-right{gap:7px}
+  .series-pill{font-size:10px;padding:4px 8px;letter-spacing:.04em}
+  .count{font-size:10px;letter-spacing:.02em}
+}
+
+.modal-figure{background:#F8F2E9}
+@media (max-width:600px){
+  .modal-figure img{max-height:46vh}
 }
