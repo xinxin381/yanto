@@ -1,5 +1,5 @@
 /* =========================================================
-   焰团 YANTO · 情绪火花 — H5
+   ANGry MOLLY · 心火怒放 — H5
    ========================================================= */
 :root{
   --paper:#F6EFE3;
@@ -230,7 +230,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   background:linear-gradient(180deg,#FAF0DF,#F1E1C6);
 }
 .box .box-body::before{
-  content:"YANTO · 01";position:absolute;left:10px;bottom:8px;
+  content:"MOLLY · 01";position:absolute;left:10px;bottom:8px;
   font-size:7px;letter-spacing:.16em;color:rgba(120,90,60,.5);
 }
 .box .box-body::after{
