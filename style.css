@@ -357,6 +357,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .about-list dd{text-align:left}
 }
 
+@media (min-width:900px){
+  .grid{grid-template-columns:repeat(3,1fr);gap:clamp(18px,2vw,26px)}
+}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   html{scroll-behavior:auto}
