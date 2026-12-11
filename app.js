@@ -56,19 +56,19 @@
 
 
   const FAMILY = [
-    { ip:'MOLLY', name:'MOLLY', en:'POP MART IP', no:'SINCE 2006', img:'images/family/molly.jpg',
+    { ip:'MOLLY', nick:'嘟嘴女孩', name:'MOLLY', en:'POP MART IP', no:'SINCE 2006', img:'images/family/molly.jpg',
       quote:'“我不高兴，但我很可爱。”',
       desc:'金色卷发、湖绿色大眼睛、永远嘟着的小嘴——POP MART 最早被记住的一张脸。心火怒放的 Molly 就是她“生气版本”的样子。' },
-    { ip:'CRYBABY', name:'CRYBABY', en:'POP MART IP', no:'SINCE 2017', img:'images/family/crybaby.jpg',
+    { ip:'CRYBABY', nick:'爱哭鬼', name:'CRYBABY', en:'POP MART IP', no:'SINCE 2017', img:'images/family/crybaby.jpg',
       quote:'“眼泪掉下来，也是一种说话方式。”',
       desc:'抱着小红花和奶瓶的哭泣婴儿，眼角的泪珠是她的标志。她的每一次哭，都像在替大人把情绪说出来。' },
-    { ip:'SKULLPANDA', name:'SKULLPANDA', en:'POP MART IP', no:'SINCE 2019', img:'images/family/skullpanda.jpg',
+    { ip:'SKULLPANDA', nick:'熊猫骷髅', name:'SKULLPANDA', en:'POP MART IP', no:'SINCE 2019', img:'images/family/skullpanda.jpg',
       quote:'“乖和酷，可以同时长在脸上。”',
       desc:'骷髅形状的熊猫兜帽、黑纱裙、深红唇。她把哥特和可爱缝在一起，是家族里最冷也最上镜的一位。' },
-    { ip:'DIMOO', name:'DIMOO', en:'POP MART IP', no:'SINCE 2019', img:'images/family/dimoo.jpg',
+    { ip:'DIMOO', nick:'云朵男孩', name:'DIMOO', en:'POP MART IP', no:'SINCE 2019', img:'images/family/dimoo.jpg',
       quote:'“我在云上，慢慢想事情。”',
       desc:'头发是一团云的小男孩，身边总飘着星星。他不吵不闹，把世界看得很轻，也很认真。' },
-    { ip:'HIRONO', name:'HIRONO', en:'POP MART IP', no:'SINCE 2021', img:'images/family/hirono.jpg',
+    { ip:'HIRONO', nick:'熊耳帽', name:'HIRONO', en:'POP MART IP', no:'SINCE 2021', img:'images/family/hirono.jpg',
       quote:'“不高兴，也可以不说。”',
       desc:'戴熊耳连帽的小个子男孩，垂着眼、抿着嘴。他代表那类“什么都不说，但你都懂”的情绪。' }
   ];
@@ -150,7 +150,7 @@
       <button class="family-card" data-i="${i}" aria-label="${f.name}">
         <span class="family-img"><img src="${f.img}" alt="${f.name}" loading="lazy" width="900" height="900"></span>
         <span class="family-body">
-          <span class="family-ip">${f.ip}</span>
+          <span class="family-ip">${f.nick}</span>
           <span class="family-name">${f.name}</span>
           <span class="family-since">${f.no}</span>
         </span>
